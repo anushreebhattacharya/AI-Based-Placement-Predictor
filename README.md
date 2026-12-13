@@ -542,29 +542,6 @@ Production environment variables should be configured through the respective dep
 
 ---
 
-# 📸 Screenshots
-
-> Add screenshots of the application here after the UI is finalized.
-
-Recommended screenshots:
-
-1. Home Page
-2. Login/Register
-3. Dashboard
-4. Prediction Form
-5. Prediction Result
-6. Skill Gap Analyzer
-7. Prediction History
-8. Profile Page
-
-Example:
-
-```markdown
-![Dashboard](screenshots/dashboard.png)
-```
-
----
-
 # 🌱 Future Improvements
 
 Planned improvements include:
